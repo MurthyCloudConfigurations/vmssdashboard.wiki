@@ -32,6 +32,9 @@
 
 	> `az vmss update-instances --instance-id <vm_number> -g <resource_group_name>  --name <vmss_name>`
 
+
+    ![VMSSdashboard](https://raw.githubusercontent.com/gbowerman/vmssdashboard/master/docs/vmsseditor-img.png)
+
 ***
 
 ## References:
