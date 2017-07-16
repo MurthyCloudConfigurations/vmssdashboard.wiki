@@ -35,6 +35,6 @@
 ***
 
 ## References:
-https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-upgrade-scale-set
-https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal
-https://github.com/gbowerman/vmssdashboard
+* https://docs.microsoft.com/en-us/azure/virtual-machine-scale-sets/virtual-machine-scale-sets-upgrade-scale-set
+* https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal
+* https://github.com/gbowerman/vmssdashboard
